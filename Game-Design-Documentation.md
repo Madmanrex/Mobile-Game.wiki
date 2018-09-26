@@ -1,0 +1,1 @@
+Game Design Documentation will be placed here so everyone can keep track and up to date with the designed plans.
